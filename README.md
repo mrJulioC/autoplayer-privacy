@@ -1,0 +1,1 @@
+# AutoPlayer Privacy Policy
